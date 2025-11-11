@@ -1,0 +1,31 @@
+canvas{
+  
+  border: 1px solid black;
+  margin: 2% 0 0 35%;
+  background-color: darkgreen;
+
+}
+
+#gif{
+  
+ margin: -31% 0 0 23% 
+
+}
+
+body {
+  
+  background-color: brown;
+
+}
+
+#score{
+
+  width: 120px;
+  height: 100px;
+  background-color: darkorange;
+  margin: 0 0 0 23%;
+  text-align: center;
+  align-content: center
+
+}
+
